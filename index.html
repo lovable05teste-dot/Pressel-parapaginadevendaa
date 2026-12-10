@@ -195,6 +195,40 @@
 <article class="card"><a class="square go" href="https://nataldepromodomes.vercel.app/produto/9261000043"><img src="/_vercel/image?url=https%3A%2F%2Fi.imgur.com%2Fxl5Ej3f.jpg&w=480&q=75" alt="Cooktop 5 Bocas a Gás Electrolux Mesa de Vidro Efficient Grade de Aço Fosco (KE5GR) Bivolt" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://i.imgur.com/xl5Ej3f.jpg'"></a><h2>Cooktop 5 Bocas a Gás Electrolux Mesa de Vidro Efficient Grade de Aço Fosco (KE5GR) Bivolt</h2><a class="btn" href="https://nataldepromodomes.vercel.app/produto/9261000043">Continuar</a></article>
 <article class="card"><a class="square go" href="https://nataldepromodomes.vercel.app/produto/1068100044"><img src="/_vercel/image?url=https%3A%2F%2Fi.imgur.com%2FzCSSp7k.jpg&w=480&q=75" alt="Tenda Gazebo Pé Alumínio Articulado Dobrável Azul 3x3m Mar Kala" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://i.imgur.com/zCSSp7k.jpg'"></a><h2>Tenda Gazebo Pé Alumínio Articulado Dobrável Azul 3x3m Mar Kala</h2><a class="btn" href="https://nataldepromodomes.vercel.app/produto/1068100044">Continuar</a></article>
 </main>
-<script>(function(){var q=location.search.slice(1);document.querySelectorAll("a.btn,a.go").forEach(function(a){if(q)a.href=a.href+(a.href.indexOf("?")>-1?"&":"?")+q;a.addEventListener("click",function(){var b=a.classList.contains("btn")?a:(a.parentNode.querySelector("a.btn")||a);if(!b.getAttribute("data-t")){b.setAttribute("data-t",b.textContent);b.textContent="Carregando\u2026";b.style.opacity=".75"}})});window.addEventListener("pageshow",function(){document.querySelectorAll("a.btn[data-t]").forEach(function(b){b.textContent=b.getAttribute("data-t");b.style.opacity="";b.removeAttribute("data-t")})})})();</script>
+<script>
+(function () {
+  var incoming = new URLSearchParams(window.location.search);
+  var links = document.querySelectorAll('a.btn, a.go');
+
+  links.forEach(function (link) {
+    if (incoming.size) {
+      var destination = new URL(link.getAttribute('href'), window.location.href);
+      var keys = new Set(incoming.keys());
+      keys.forEach(function (key) { destination.searchParams.delete(key); });
+      incoming.forEach(function (value, key) { destination.searchParams.append(key, value); });
+      link.href = destination.href;
+    }
+
+    link.addEventListener('click', function () {
+      var button = link.classList.contains('btn')
+        ? link
+        : (link.parentNode.querySelector('a.btn') || link);
+      if (!button.hasAttribute('data-original-text')) {
+        button.setAttribute('data-original-text', button.textContent);
+        button.textContent = 'Carregando…';
+        button.style.opacity = '.75';
+      }
+    });
+  });
+
+  window.addEventListener('pageshow', function () {
+    document.querySelectorAll('a.btn[data-original-text]').forEach(function (button) {
+      button.textContent = button.getAttribute('data-original-text');
+      button.style.opacity = '';
+      button.removeAttribute('data-original-text');
+    });
+  });
+})();
+</script>
 </body>
 </html>

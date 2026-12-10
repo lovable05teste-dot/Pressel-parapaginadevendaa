@@ -22,6 +22,40 @@
   <h1>Torre de Som LG XBOOM RNC7 Bluetooth, 230W, Som Potente e Imersivo, Iluminação LED, Party Mode, Conectividade Avançada e Design Compacto para Festas e Eventos</h1>
   <a class="btn" href="https://nataldepromodomes.vercel.app/produto/1869000040">Continuar</a>
 </main>
-<script>(function(){var q=location.search.slice(1);document.querySelectorAll("a.btn,a.go").forEach(function(a){if(q)a.href=a.href+(a.href.indexOf("?")>-1?"&":"?")+q;a.addEventListener("click",function(){var b=a.classList.contains("btn")?a:(a.parentNode.querySelector("a.btn")||a);if(!b.getAttribute("data-t")){b.setAttribute("data-t",b.textContent);b.textContent="Carregando\u2026";b.style.opacity=".75"}})});window.addEventListener("pageshow",function(){document.querySelectorAll("a.btn[data-t]").forEach(function(b){b.textContent=b.getAttribute("data-t");b.style.opacity="";b.removeAttribute("data-t")})})})();</script>
+<script>
+(function () {
+  var incoming = new URLSearchParams(window.location.search);
+  var links = document.querySelectorAll('a.btn, a.go');
+
+  links.forEach(function (link) {
+    if (incoming.size) {
+      var destination = new URL(link.getAttribute('href'), window.location.href);
+      var keys = new Set(incoming.keys());
+      keys.forEach(function (key) { destination.searchParams.delete(key); });
+      incoming.forEach(function (value, key) { destination.searchParams.append(key, value); });
+      link.href = destination.href;
+    }
+
+    link.addEventListener('click', function () {
+      var button = link.classList.contains('btn')
+        ? link
+        : (link.parentNode.querySelector('a.btn') || link);
+      if (!button.hasAttribute('data-original-text')) {
+        button.setAttribute('data-original-text', button.textContent);
+        button.textContent = 'Carregando…';
+        button.style.opacity = '.75';
+      }
+    });
+  });
+
+  window.addEventListener('pageshow', function () {
+    document.querySelectorAll('a.btn[data-original-text]').forEach(function (button) {
+      button.textContent = button.getAttribute('data-original-text');
+      button.style.opacity = '';
+      button.removeAttribute('data-original-text');
+    });
+  });
+})();
+</script>
 </body>
 </html>
