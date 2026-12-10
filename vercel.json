@@ -20,376 +20,379 @@
       }
     ]
   },
-  "rewrites": [
+  "routes": [
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-jogo-panelas-inducao\\.vercel\\.app"
         }
       ],
-      "destination": "/jogo-panelas-inducao/index.html"
+      "dest": "/jogo-panelas-inducao/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-churrasqueira-california-bacia\\.vercel\\.app"
         }
       ],
-      "destination": "/churrasqueira-california-bacia/index.html"
+      "dest": "/churrasqueira-california-bacia/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-cadeira-praia-aco\\.vercel\\.app"
         }
       ],
-      "destination": "/cadeira-praia-aco/index.html"
+      "dest": "/cadeira-praia-aco/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-escada-aluminio-dobravel\\.vercel\\.app"
         }
       ],
-      "destination": "/escada-aluminio-dobravel/index.html"
+      "dest": "/escada-aluminio-dobravel/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-robo-aspirador-po\\.vercel\\.app"
         }
       ],
-      "destination": "/robo-aspirador-po/index.html"
+      "dest": "/robo-aspirador-po/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-fritadeira-eletrica-afon\\.vercel\\.app"
         }
       ],
-      "destination": "/fritadeira-eletrica-afon/index.html"
+      "dest": "/fritadeira-eletrica-afon/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-geladeira-consul-frost\\.vercel\\.app"
         }
       ],
-      "destination": "/geladeira-consul-frost/index.html"
+      "dest": "/geladeira-consul-frost/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-cafeteira-tres-coracoes\\.vercel\\.app"
         }
       ],
-      "destination": "/cafeteira-tres-coracoes/index.html"
+      "dest": "/cafeteira-tres-coracoes/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-fogao-brastemp-4\\.vercel\\.app"
         }
       ],
-      "destination": "/fogao-brastemp-4/index.html"
+      "dest": "/fogao-brastemp-4/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-bateria-moura-60ah\\.vercel\\.app"
         }
       ],
-      "destination": "/bateria-moura-60ah/index.html"
+      "dest": "/bateria-moura-60ah/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-jbl-boombox-4\\.vercel\\.app"
         }
       ],
-      "destination": "/jbl-boombox-4/index.html"
+      "dest": "/jbl-boombox-4/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-forno-eletrico-philco\\.vercel\\.app"
         }
       ],
-      "destination": "/forno-eletrico-philco/index.html"
+      "dest": "/forno-eletrico-philco/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-smartphone-xiaomi-redmi\\.vercel\\.app"
         }
       ],
-      "destination": "/smartphone-xiaomi-redmi/index.html"
+      "dest": "/smartphone-xiaomi-redmi/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-purificador-agua-gelada\\.vercel\\.app"
         }
       ],
-      "destination": "/purificador-agua-gelada/index.html"
+      "dest": "/purificador-agua-gelada/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-bicicleta-aluminio-aro\\.vercel\\.app"
         }
       ],
-      "destination": "/bicicleta-aluminio-aro/index.html"
+      "dest": "/bicicleta-aluminio-aro/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-esmerilhadeira-angular-bosch\\.vercel\\.app"
         }
       ],
-      "destination": "/esmerilhadeira-angular-bosch/index.html"
+      "dest": "/esmerilhadeira-angular-bosch/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-comoda-8-gavetas\\.vercel\\.app"
         }
       ],
-      "destination": "/comoda-8-gavetas/index.html"
+      "dest": "/comoda-8-gavetas/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-andador-infantil-bebe\\.vercel\\.app"
         }
       ],
-      "destination": "/andador-infantil-bebe/index.html"
+      "dest": "/andador-infantil-bebe/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-chave-impacto-parafusadeira\\.vercel\\.app"
         }
       ],
-      "destination": "/chave-impacto-parafusadeira/index.html"
+      "dest": "/chave-impacto-parafusadeira/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-capacete-moto-integral\\.vercel\\.app"
         }
       ],
-      "destination": "/capacete-moto-integral/index.html"
+      "dest": "/capacete-moto-integral/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-pneu-direction-2\\.vercel\\.app"
         }
       ],
-      "destination": "/pneu-direction-2/index.html"
+      "dest": "/pneu-direction-2/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-lavadora-alta-pressao\\.vercel\\.app"
         }
       ],
-      "destination": "/lavadora-alta-pressao/index.html"
+      "dest": "/lavadora-alta-pressao/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-sony-playstation-4\\.vercel\\.app"
         }
       ],
-      "destination": "/sony-playstation-4/index.html"
+      "dest": "/sony-playstation-4/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-playstation-5-slim\\.vercel\\.app"
         }
       ],
-      "destination": "/playstation-5-slim/index.html"
+      "dest": "/playstation-5-slim/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-console-xbox-series\\.vercel\\.app"
         }
       ],
-      "destination": "/console-xbox-series/index.html"
+      "dest": "/console-xbox-series/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-climatizador-ambientes-industrial\\.vercel\\.app"
         }
       ],
-      "destination": "/climatizador-ambientes-industrial/index.html"
+      "dest": "/climatizador-ambientes-industrial/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-freezer-horizontal-418l\\.vercel\\.app"
         }
       ],
-      "destination": "/freezer-horizontal-418l/index.html"
+      "dest": "/freezer-horizontal-418l/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-smart-tv-aoc\\.vercel\\.app"
         }
       ],
-      "destination": "/smart-tv-aoc/index.html"
+      "dest": "/smart-tv-aoc/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-motosserra-sabre-tekna\\.vercel\\.app"
         }
       ],
-      "destination": "/motosserra-sabre-tekna/index.html"
+      "dest": "/motosserra-sabre-tekna/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-lavadora-lava-jato\\.vercel\\.app"
         }
       ],
-      "destination": "/lavadora-lava-jato/index.html"
+      "dest": "/lavadora-lava-jato/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-rocadeira-knakasaki-75cc\\.vercel\\.app"
         }
       ],
-      "destination": "/rocadeira-knakasaki-75cc/index.html"
+      "dest": "/rocadeira-knakasaki-75cc/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-caixa-amplificada-mondial\\.vercel\\.app"
         }
       ],
-      "destination": "/caixa-amplificada-mondial/index.html"
+      "dest": "/caixa-amplificada-mondial/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-torre-som-lg\\.vercel\\.app"
         }
       ],
-      "destination": "/torre-som-lg/index.html"
+      "dest": "/torre-som-lg/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-ventilador-coluna-50cm\\.vercel\\.app"
         }
       ],
-      "destination": "/ventilador-coluna-50cm/index.html"
+      "dest": "/ventilador-coluna-50cm/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-arvore-natal-pinheiro\\.vercel\\.app"
         }
       ],
-      "destination": "/arvore-natal-pinheiro/index.html"
+      "dest": "/arvore-natal-pinheiro/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-cooktop-5-bocas-electrolux\\.vercel\\.app"
         }
       ],
-      "destination": "/cooktop-5-bocas-electrolux/index.html"
+      "dest": "/cooktop-5-bocas-electrolux/index.html"
     },
     {
-      "source": "/",
+      "src": "/",
       "has": [
         {
           "type": "host",
           "value": "pre-tenda-gazebo-mar-kala\\.vercel\\.app"
         }
       ],
-      "destination": "/tenda-gazebo-mar-kala/index.html"
+      "dest": "/tenda-gazebo-mar-kala/index.html"
+    },
+    {
+      "handle": "filesystem"
     }
   ]
 }
